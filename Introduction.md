@@ -1,5 +1,3 @@
-# Introduction
-
 Welcome.  You are about to become the proud owner of a shiny new Reality2 node.  These documents will help you get the most out of Reality2, and envelope you into the world of Sentient Digital Agents.
 
 ### Table of Contents
