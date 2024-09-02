@@ -3,7 +3,7 @@ Welcome.  You are about to become the proud owner of a shiny new Reality2 node. 
 ### Table of Contents
 
 1. [Getting Started - to get you going in both the understanding of what Reality2 is all about, and how to install it.](1%20Getting%20Started/README.md)
-2. [Definitions - making the definition files for Sentants.](2%20Definitions/README.md)
+2. [Definitions - making the definition files for Sentants.](/reality-two/reality2-node-core-elixir/wiki/Getting-Started)
 3. [Plugins - some inbuilt plugins and external plugin definitions](3%20Plugins/README.md)
 4. [GraphQL - the GraphQL queries, mutations and subscriptions.](4%20GraphQL/README.md)
 5. [Python - some python examples, and a useful Reality2-GraphQL module for your own code.](5%20Python/README.md)
